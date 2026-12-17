@@ -94,6 +94,50 @@ nav .navbar-nav > .nav-item > .nav-link,
   font-weight: inherit;
 }
 
+.support-funding {
+  text-align: center;
+
+  .funding-logos {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.7fr;
+    gap: 2rem 1.5rem;
+    place-items: center;
+    margin-top: 2rem;
+  }
+
+  img {
+    width: 100%;
+    height: 120px;
+    object-fit: contain;
+  }
+
+  .funding-wordmark {
+    max-width: 300px;
+    height: auto;
+  }
+
+  body:not(.dark) & .funding-wordmark {
+    mix-blend-mode: multiply;
+  }
+
+  // The supplied medicine wordmark has large white margins above and below.
+  .funding-medicine {
+    height: 60px;
+    object-fit: cover;
+  }
+
+  @media (max-width: 575.98px) {
+    .funding-logos {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      row-gap: 1.25rem;
+    }
+
+    .funding-wordmark {
+      grid-column: 1 / -1;
+    }
+  }
+}
+
 /* Keep the native People block; scope the 1/2/4-column layout to this section. */
 #lab-members {
   .section-heading h1 { font-size: 1.5rem; }

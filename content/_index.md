@@ -170,34 +170,21 @@ sections:
 
   
   - block: markdown
+    id: funding
     content:
       title: Support & Funding
       subtitle: 
       text: |-
-        <style>
-            .support-funding {
-                text-align: center;
-                margin: 10px 0;
-            }
-            .logos {
-                display: flex;
-                justify-content: center;
-                gap: 50px;
-                flex-wrap: wrap;
-            }
-            .logos img {
-                height: 120px;
-                width: auto;
-            }
-        </style>
-
         <div class="support-funding">
-            <p>We appreciate the support from the below organizations & agencies.</p>
-            <div class="logos">
-                <img src="files/nih.png" alt="NIH">
-                <img src="files/yale.png" alt="Yale">
-                <img src="files/ysph_logo.png" alt="Yale School of Public Health">
-            </div>
+          <p>We thank the following organizations for their support.</p>
+          <div class="funding-logos">
+            <img src="files/nih.png" alt="National Institutes of Health (NIH)">
+            <img src="files/ysph_logo.png" alt="Yale School of Public Health">
+            <img class="funding-wordmark funding-medicine" src="files/yale-school-of-medicine.png" alt="Yale School of Medicine">
+            <img src="files/yale-cbb.png" alt="Yale Computational Biology and Bioinformatics">
+            <img src="files/yale-pepper-center.png" alt="Yale Pepper Older Americans Independence Center">
+            <img class="funding-wordmark" src="files/yale-wu-tsai-institute.png" alt="Yale Wu Tsai Institute">
+          </div>
         </div>
         
     design:
